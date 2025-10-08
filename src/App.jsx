@@ -464,7 +464,9 @@ AGORA CRIE OS 4 ROTEIROS COMPLETOS seguindo EXATAMENTE esta estrutura profission
       {/* Header */}
       <header className="bg-white shadow-sm border-b border-gray-200">
         <div className="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
-          <img src="/assets/logo.png" alt="AIGTX Logo" className="h-10" />
+          <a href="https://agenciagtx.com.br" target="_blank" rel="noopener noreferrer" className="transition-opacity hover:opacity-80">
+            <img src="/assets/logo.png" alt="A|GTX - Agência de Marketing Digital e Criação de Conteúdo" className="h-10" />
+          </a>
           <div className="flex items-center gap-2 text-gray-600">
             <Sparkles className="w-5 h-5 text-lime-500" />
             <span className="font-semibold">Gerador de Roteiros Virais</span>
@@ -617,7 +619,7 @@ AGORA CRIE OS 4 ROTEIROS COMPLETOS seguindo EXATAMENTE esta estrutura profission
                   <div>
                     <label className="block text-sm font-semibold text-gray-700 mb-2 flex items-center gap-2">
                       <LinkIcon className="w-4 h-4" />
-                      Link de Notícia
+                      Link de Notícia/Vídeo Público
                     </label>
                     <input
                       type="url"
@@ -627,7 +629,7 @@ AGORA CRIE OS 4 ROTEIROS COMPLETOS seguindo EXATAMENTE esta estrutura profission
                         setVideoFile(null);
                         document.getElementById('videoUpload').value = '';
                       }}
-                      placeholder="Link da sua noticia aqui..."
+                      placeholder="Link da sua noticia..."
                       className="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-lime-500 focus:outline-none transition disabled:bg-gray-100 disabled:cursor-not-allowed"
                       disabled={videoFile}
                     />
