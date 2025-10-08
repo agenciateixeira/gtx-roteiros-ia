@@ -627,13 +627,13 @@ AGORA CRIE OS 4 ROTEIROS COMPLETOS seguindo EXATAMENTE esta estrutura profission
                         setVideoFile(null);
                         document.getElementById('videoUpload').value = '';
                       }}
-                      placeholder="https://youtube.com/... ou https://g1.globo.com/..."
+                      placeholder="Link da sua noticia aqui..."
                       className="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-lime-500 focus:outline-none transition disabled:bg-gray-100 disabled:cursor-not-allowed"
                       disabled={videoFile}
                     />
                     <p className="text-xs text-gray-500 mt-2">
-                      ✅ Funciona: <strong>YouTube</strong>, G1, UOL, Folha<br/>
-                      ❌ NÃO funciona: Instagram, TikTok, Facebook (faça upload)
+                      ✅ Funciona: <strong>G1</strong>, UOL, Folha<br/>
+                      ❌ NÃO funciona: Youtube, Instagram, TikTok, Facebook (faça upload)
                     </p>
                   </div>
 
